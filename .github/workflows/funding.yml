@@ -2,7 +2,7 @@ name: Delta Funding Rate Scanner
 
 on:
   schedule:
-    - cron: "*/25 * * * *"   # runs every 30 minutes
+    - cron: "0 * * * *" # runs every hour
   workflow_dispatch:
 
 jobs:
